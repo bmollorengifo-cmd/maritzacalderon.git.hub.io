@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Control de Ventas</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <header class="navbar">
+        <h1>Sistema de Ventas</h1>
+        <nav>
+            <a href="index.html" class="active">Ventas</a>
+            <a href="productos.html">Productos</a>
+            <a href="clientes.html">Clientes</a>
+            <a href="#reportes">Reportes</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Acciones Rápidas</h2>
+            <button class="btn btn-primary">➕ Nueva Venta</button>
+            <div class="stats">
+                <p>Ventas Hoy: <span class="data">1,540.00</span></p>
+                <p>Productos en Stock: <span class="data">350</span></p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <h2>🛒 Listado de Últimas Ventas</h2>
+            
+            <div class="card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID Venta</th>
+                            <th>Fecha</th>
+                            <th>Cliente</th>
+                            <th>Total</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#101</td>
+                            <td>2025-10-29</td>
+                            <td>Juan Pérez</td>
+                            <td>150.50</td>
+                            <td><span class="status-pagada">Pagada</span></td>
+                            <td><a href="#">Ver Detalle</a></td>
+                        </tr>
+                        <tr>
+                            <td>#102</td>
+                            <td>2025-10-29</td>
+                            <td>María López</td>
+                            <td>20.00</td>
+                            <td><span class="status-pendiente">Pendiente</span></td>
+                            <td><a href="#">Ver Detalle</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Sistema de Ventas. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
